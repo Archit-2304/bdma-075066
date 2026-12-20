@@ -26,7 +26,7 @@ All records are synthetic and do not represent real customers, bank accounts, ba
 - `documentation/validation_log.md`: validation outcomes
 - `documentation/QUERY_EXECUTION_GUIDE.txt`: execution instructions
 - `evidence/`: genuine screenshots shared from the MongoDB Compass/Shell session
-- `BDMA_Assignment_1_Report_Archit_Sarkar.pdf`: final report
+- `BDMA_Assignment_1_Report_075066`: final report
 
 ## Reproduce the data
 Run from this folder:
