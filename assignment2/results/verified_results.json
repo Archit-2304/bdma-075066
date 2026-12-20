@@ -1,0 +1,240 @@
+{
+  "raw_rows": 541909,
+  "exact_duplicates_removed": 5268,
+  "rows_after_dedup": 536641,
+  "cancellation_rows_removed": 9251,
+  "rows_after_cancellation": 527390,
+  "nonpositive_quantity_or_price_rows_removed": 2512,
+  "clean_rows": 524878,
+  "missing_customer_ids_raw": 135080,
+  "missing_descriptions_raw": 1454,
+  "customer_count_with_id": 4338,
+  "invoice_count": 19960,
+  "product_codes": 3922,
+  "countries": 38,
+  "total_item_revenue": 10642110.8,
+  "period_start": "2010-12-01 08:26:00",
+  "period_end": "2011-12-09 12:50:00",
+  "customer_segments": [
+    {
+      "customer_type": "One-time",
+      "customers": 1493,
+      "revenue": 613989.56,
+      "invoices": 1493,
+      "revenue_share_pct": 6.91
+    },
+    {
+      "customer_type": "Repeat",
+      "customers": 2845,
+      "revenue": 8273219.33,
+      "invoices": 17039,
+      "revenue_share_pct": 93.09
+    }
+  ],
+  "top_customers": [
+    {
+      "CustomerID": 14646,
+      "invoice_count": 73,
+      "revenue": 280206.02,
+      "avg_order_value": 3838.44
+    },
+    {
+      "CustomerID": 18102,
+      "invoice_count": 60,
+      "revenue": 259657.3,
+      "avg_order_value": 4327.62
+    },
+    {
+      "CustomerID": 17450,
+      "invoice_count": 46,
+      "revenue": 194390.79,
+      "avg_order_value": 4225.89
+    },
+    {
+      "CustomerID": 16446,
+      "invoice_count": 2,
+      "revenue": 168472.5,
+      "avg_order_value": 84236.25
+    },
+    {
+      "CustomerID": 14911,
+      "invoice_count": 201,
+      "revenue": 143711.17,
+      "avg_order_value": 714.98
+    },
+    {
+      "CustomerID": 12415,
+      "invoice_count": 21,
+      "revenue": 124914.53,
+      "avg_order_value": 5948.31
+    },
+    {
+      "CustomerID": 14156,
+      "invoice_count": 55,
+      "revenue": 117210.08,
+      "avg_order_value": 2131.09
+    },
+    {
+      "CustomerID": 17511,
+      "invoice_count": 31,
+      "revenue": 91062.38,
+      "avg_order_value": 2937.5
+    },
+    {
+      "CustomerID": 16029,
+      "invoice_count": 63,
+      "revenue": 80850.84,
+      "avg_order_value": 1283.35
+    },
+    {
+      "CustomerID": 12346,
+      "invoice_count": 1,
+      "revenue": 77183.6,
+      "avg_order_value": 77183.6
+    }
+  ],
+  "top_products": [
+    {
+      "StockCode": "DOT",
+      "Description": "DOTCOM POSTAGE",
+      "units_sold": 706,
+      "revenue": 206248.77,
+      "invoice_count": 706
+    },
+    {
+      "StockCode": "22423",
+      "Description": "REGENCY CAKESTAND 3 TIER",
+      "units_sold": 13851,
+      "revenue": 174156.54,
+      "invoice_count": 1988
+    },
+    {
+      "StockCode": "23843",
+      "Description": "PAPER CRAFT , LITTLE BIRDIE",
+      "units_sold": 80995,
+      "revenue": 168469.6,
+      "invoice_count": 1
+    },
+    {
+      "StockCode": "85123A",
+      "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "units_sold": 37580,
+      "revenue": 104284.24,
+      "invoice_count": 2189
+    },
+    {
+      "StockCode": "47566",
+      "Description": "PARTY BUNTING",
+      "units_sold": 18283,
+      "revenue": 99445.23,
+      "invoice_count": 1685
+    },
+    {
+      "StockCode": "85099B",
+      "Description": "JUMBO BAG RED RETROSPOT",
+      "units_sold": 48371,
+      "revenue": 94159.81,
+      "invoice_count": 2089
+    },
+    {
+      "StockCode": "23166",
+      "Description": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "units_sold": 78033,
+      "revenue": 81700.92,
+      "invoice_count": 247
+    },
+    {
+      "StockCode": "POST",
+      "Description": "POSTAGE",
+      "units_sold": 3150,
+      "revenue": 78101.88,
+      "invoice_count": 1126
+    },
+    {
+      "StockCode": "M",
+      "Description": "Manual",
+      "units_sold": 6984,
+      "revenue": 77750.27,
+      "invoice_count": 289
+    },
+    {
+      "StockCode": "23084",
+      "Description": "RABBIT NIGHT LIGHT",
+      "units_sold": 30739,
+      "revenue": 66870.03,
+      "invoice_count": 994
+    }
+  ],
+  "top_countries": [
+    {
+      "Country": "United Kingdom",
+      "units_sold": 4646906,
+      "revenue": 9001744.09,
+      "invoices": 18019,
+      "revenue_share_pct": 84.59
+    },
+    {
+      "Country": "Netherlands",
+      "units_sold": 200361,
+      "revenue": 285446.34,
+      "invoices": 94,
+      "revenue_share_pct": 2.68
+    },
+    {
+      "Country": "EIRE",
+      "units_sold": 147007,
+      "revenue": 283140.52,
+      "invoices": 288,
+      "revenue_share_pct": 2.66
+    },
+    {
+      "Country": "Germany",
+      "units_sold": 119154,
+      "revenue": 228678.4,
+      "invoices": 457,
+      "revenue_share_pct": 2.15
+    },
+    {
+      "Country": "France",
+      "units_sold": 112060,
+      "revenue": 209625.37,
+      "invoices": 392,
+      "revenue_share_pct": 1.97
+    },
+    {
+      "Country": "Australia",
+      "units_sold": 83891,
+      "revenue": 138453.81,
+      "invoices": 57,
+      "revenue_share_pct": 1.3
+    },
+    {
+      "Country": "Spain",
+      "units_sold": 27933,
+      "revenue": 61558.56,
+      "invoices": 90,
+      "revenue_share_pct": 0.58
+    },
+    {
+      "Country": "Switzerland",
+      "units_sold": 30617,
+      "revenue": 57067.6,
+      "invoices": 54,
+      "revenue_share_pct": 0.54
+    },
+    {
+      "Country": "Belgium",
+      "units_sold": 23237,
+      "revenue": 41196.34,
+      "invoices": 98,
+      "revenue_share_pct": 0.39
+    },
+    {
+      "Country": "Sweden",
+      "units_sold": 36078,
+      "revenue": 38367.83,
+      "invoices": 36,
+      "revenue_share_pct": 0.36
+    }
+  ]
+}

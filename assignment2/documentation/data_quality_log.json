@@ -1,0 +1,12 @@
+{
+  "raw_rows": 541909,
+  "exact_duplicates_removed": 5268,
+  "rows_after_dedup": 536641,
+  "cancellation_rows_removed": 9251,
+  "rows_after_cancellation": 527390,
+  "rows_removed_for_nonpositive_quantity_or_price_and_other_invalid_required_fields": 2512,
+  "clean_rows": 524878,
+  "missing_customer_ids_raw": 135080,
+  "missing_descriptions_raw": 1454,
+  "policy": "Missing CustomerID and Description values are retained in the cleaned transaction collection; customer-level analysis excludes null CustomerID, while product/country analyses retain eligible rows."
+}

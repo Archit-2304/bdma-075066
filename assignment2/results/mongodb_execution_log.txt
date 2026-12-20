@@ -1,0 +1,12 @@
+MongoDB Atlas execution evidence — Roll No. 075066
+MongoDB Shell 2.14.4; database online_retail_analytics; collection retail_transactions.
+Student executed scripts/assignment2_queries.js. Screenshots are stored in evidence/.
+Q0 total rows: 524878
+Q0 rows with non-null customerId: 392692 (line count, not distinct customers)
+Q1 top 10 customers: executed; see evidence/Q0-Q1.webp
+Q2 repeat: 2845 customers; 17039 invoices; GBP 8273219.333; 93.0913% of known-customer revenue.
+Q2 one-time: 1493 customers; 1493 invoices; GBP 613989.561; 6.9087% of known-customer revenue.
+Q3 top 10 products: executed; see evidence/Q2-Q3.webp
+Q4 country performance: executed; full table in results/country_performance.csv
+Q5: 524878 rows; GBP 10642110.804 revenue; 5572420 units; 19960 distinct invoices.
+Q5 matches independently computed prepared-source totals.
