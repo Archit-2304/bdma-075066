@@ -1,0 +1,80 @@
+{
+  "customers": 1000,
+  "accounts": 1200,
+  "customers_by_city": {
+    "Pune": 70,
+    "Jaipur": 82,
+    "Kolkata": 99,
+    "Bengaluru": 69,
+    "Gurugram": 92,
+    "Ahmedabad": 91,
+    "Chennai": 86,
+    "Delhi": 93,
+    "Lucknow": 95,
+    "Hyderabad": 76,
+    "Noida": 78,
+    "Mumbai": 69
+  },
+  "accounts_by_type": {
+    "Fixed Deposit": {
+      "count": 192,
+      "total_balance_inr": 229488754.78,
+      "average_balance_inr": 1195253.93
+    },
+    "Savings": {
+      "count": 847,
+      "total_balance_inr": 1027406430.83,
+      "average_balance_inr": 1212994.61
+    },
+    "Current": {
+      "count": 161,
+      "total_balance_inr": 209687237.75,
+      "average_balance_inr": 1302405.2
+    }
+  },
+  "accounts_by_status": {
+    "Active": {
+      "count": 976,
+      "total_balance_inr": 1196101996.71
+    },
+    "Closed": {
+      "count": 70,
+      "total_balance_inr": 84292280.54
+    },
+    "Dormant": {
+      "count": 154,
+      "total_balance_inr": 186188146.11
+    }
+  },
+  "customers_by_occupation": {
+    "Retired": {
+      "count": 170,
+      "average_annual_income_inr": 1737686.39
+    },
+    "Salaried": {
+      "count": 166,
+      "average_annual_income_inr": 1907889.78
+    },
+    "Self-employed": {
+      "count": 192,
+      "average_annual_income_inr": 1748151.59
+    },
+    "Professional": {
+      "count": 154,
+      "average_annual_income_inr": 1873167.65
+    },
+    "Business owner": {
+      "count": 162,
+      "average_annual_income_inr": 1788786.36
+    },
+    "Student": {
+      "count": 156,
+      "average_annual_income_inr": 1841179.96
+    }
+  },
+  "customers_with_one_account": 800,
+  "customers_with_two_accounts": 200,
+  "orphan_accounts": 0,
+  "negative_balance_accounts": 0,
+  "missing_customer_reference_fields": 0
+}

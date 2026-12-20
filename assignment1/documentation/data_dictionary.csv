@@ -1,0 +1,17 @@
+Collection,Field,Data type,Meaning,Allowed values / units,Validation rule
+customers,customerId,Integer,Unique customer identifier; primary key,100001–101000,Required; unique
+customers,fullName,String,Synthetic customer full name,Generated from predefined name lists,Required
+customers,age,Integer,Customer age in completed years,18–75 years,Required
+customers,gender,String,Self-described gender category in synthetic data,Female; Male; Non-binary; Prefer not to say,Required
+customers,city,String,Customer city,12 predefined Indian cities,Required
+customers,occupation,String,Broad occupation category,6 predefined categories,Required
+customers,annualIncomeINR,Integer,Annual income assumption,"INR per year; 180,000–3,500,000",Required; positive
+customers,customerSince,String (ISO date),Customer onboarding date,2017-01-01 to 2025-12-31,Required; valid ISO date
+accounts,accountId,String,Unique account identifier; primary key,ACC500001 onwards,Required; unique
+accounts,customerId,Integer,Reference to customers.customerId,Must match an existing customer,Required; valid reference
+accounts,accountType,String,Type of bank account,Savings; Current; Fixed Deposit,Required
+accounts,balanceINR,Number,Account balance assumption,"INR; 0–2,500,000",Required; non-negative
+accounts,accountStatus,String,Operational account status,Active; Dormant; Closed,Required
+accounts,openedAt,String (ISO date),Account opening date,On/after customerSince; no later than 2026-06-30,Required; valid ISO date
+accounts,interestRatePct,Number,Nominal annual interest rate assumption,Savings 2.50–4.00%; Current 0%; Fixed Deposit 5.50–7.50%,Required; type-dependent
+accounts,isSalaryAccount,Boolean,Indicates salary-linked savings account,true / false,Required

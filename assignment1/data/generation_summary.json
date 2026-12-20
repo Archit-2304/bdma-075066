@@ -1,0 +1,13 @@
+{
+  "validation_status": "PASS",
+  "customer_count": 1000,
+  "account_count": 1200,
+  "unique_customer_ids": 1000,
+  "unique_account_ids": 1200,
+  "customers_with_one_account": 800,
+  "customers_with_two_accounts": 200,
+  "broken_references": 0,
+  "missing_required_values": 0,
+  "duplicate_ids": 0,
+  "generation_seed": 20261220
+}

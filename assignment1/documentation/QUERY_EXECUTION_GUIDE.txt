@@ -1,0 +1,6 @@
+1. In Compass, open MongoDB Shell; ensure the prompt shows digital_banking_analytics.
+2. Open assignment1_queries.js in VS Code.
+3. Copy and paste its contents into mongosh. If a full paste is not accepted, run one section at a time.
+4. Save the actual outputs as evidence. Never replace actual results with guessed figures.
+5. This pack covers find, filters, projection, sorting, counts, grouping, aggregation, $lookup and integrity checks.
+All records are synthetic educational data; outputs describe only this generated dataset.
