@@ -3,7 +3,7 @@
 ## Student details
 - Student: Archit Sarkar
 - Roll number: 075066
-- Programme/section: PGDM / PGDM (BDA) — [confirm section]
+- Programme: PGDM (BDA)
 - Course: Big Data Management & Analytics (BDMA)
 - Faculty: Prof. Aditya Dua
 
